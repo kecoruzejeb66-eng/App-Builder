@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Counter</string>
+    <string name="subtitle">One tap at a time.</string>
+    <string name="current_count">CURRENT COUNT</string>
+    <string name="increase">Increase count</string>
+    <string name="decrease">Decrease count</string>
+    <string name="count_description">Current count: %1$d</string>
+    <string name="reset">Reset to zero</string>
+</resources>
