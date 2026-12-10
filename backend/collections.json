@@ -1,0 +1,7 @@
+{
+  "browser_tabs": "private",
+  "browser_bookmarks": "private",
+  "browser_history": "private",
+  "browser_downloads": "private",
+  "browser_shortcuts": "private"
+}
