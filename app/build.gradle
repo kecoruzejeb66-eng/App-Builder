@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'com.hash3.githubcheck'
+ compileSdk 34
+ defaultConfig {
+  applicationId 'com.hash3.githubcheck'
+  minSdk 23
+  targetSdk 34
+  versionCode 3
+  versionName '1.0.2'
+ }
+}
