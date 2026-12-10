@@ -1,0 +1,8 @@
+{
+  "profiles": "public",
+  "mining_sessions": "public",
+  "referrals": "public",
+  "admin_settings": "public",
+  "kyc_submissions": "public",
+  "tasks": "public"
+}

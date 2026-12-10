@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.DecemberMining2026" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:textColor">@color/navy_text</item>
+    </style>
+    <color name="navy_text">#0B192C</color>
+    <color name="royal_blue">#1E3E62</color>
+    <color name="sky_blue">#0096FF</color>
+    <color name="card_bg">#F5F7FA</color>
+</resources>
