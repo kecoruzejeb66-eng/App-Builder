@@ -1,0 +1,7 @@
+{
+  "profiles": "public",
+  "posts": "public",
+  "comments": "public",
+  "follows": "public",
+  "notifications": "private"
+}
