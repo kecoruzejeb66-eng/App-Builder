@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Hash3 Robot Clicker</string>
+    <string name="accessibility_service_description">Hash3 AI Agent automated worker service. Reads screens and executes assigned tasks, automatically pausing for CAPTCHAs, OTPs, and pins.</string>
+</resources>
