@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">CloneBot Studio</string>
+    <string name="accessibility_service_desc">CloneBot Studio accessibility automation service for screen reading and AI auto-clicking tasks.</string>
+</resources>
